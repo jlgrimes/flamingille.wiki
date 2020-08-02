@@ -8,6 +8,13 @@ Start by cloning the repo
 git clone https://github.com/comp0cker/flamingille
 ```
 
+Checkout to the alpha branch
+
+```
+cd flamingille
+git checkout alpha
+```
+
 Installing packages...
 
 ```
