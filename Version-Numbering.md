@@ -1,11 +1,3 @@
-# Pre Launch
-
-For pre launch, we will use the following:
-
-### 0.x.y
-
-where x is the MVP version, and y is the beta version. Hopefully this will be updated consistently
-
-# Post Launch
-
 We will be using [Semantic Versioning](https://semver.org/) for app versioning because it's cool and I like it.
+
+As such, there will be no "alpha" or "beta" versions. The only point of alpha and beta is to denote the branches that are going to be used for development. Alpha will be updated consistently with the latest changes, beta will be updated with collections of changes after reviewed PRs, and master will be pushed to and compiled to the App Store when beta is deemed to be good enough for production.
