@@ -28,24 +28,7 @@ Pipeline for MVPs:
 * Starting out with MVP 1 (initial beta release), we will push iterative development on multiple other "Minimum Viable Products". Each MVP will build off of the previous, and will contain a **considerable amount** of user feedback per round. Each MVP will be focused on **user experience + usability**.
 * For MVPs, we will have a group of testers under the MVP group on TestFlight/Android testing. We will send out a feedback form upon upload of each MVP version, and get back a completed survey from each of the testers regarding usability. All of these comments will be regarded and thrown into the pipeline in preparation for the next MVP.
 
-This might be a bit confusing - let's look at a sample pipeline with alpha, beta, and MVP versions:
-
-```
-0.0.1 alpha build 1
-0.0.1 alpha build 2
-...
-0.1.0 beta - MVP 1 (build 15)
-0.1.0 alpha build 16
-0.1.0 alpha build 17
-...
-0.1.1 beta build 25
-0.1.1 alpha build 26
-...
-0.3.0 beta with lots of feedback - MVP 2 (build whatever)
-...
-```
-
-As you can see, not all beta versions have to be MVPs. We only want like 2-4 MVPs in total - these are meant to be fully-functional versions of the app that we disperse to our set group of testers.
+Not all beta versions have to be MVPs. We only want like 2-4 MVPs in total - these are meant to be fully-functional versions of the app that we disperse to our set group of testers.
 
 # Launch
 
