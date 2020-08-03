@@ -1,0 +1,1 @@
+We will be using [Semantic Versioning](https://semver.org/) for app versioning because it's cool and I like it.
