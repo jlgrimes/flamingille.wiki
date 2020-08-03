@@ -31,17 +31,17 @@ Pipeline for MVPs:
 This might be a bit confusing - let's look at a sample pipeline with alpha, beta, and MVP versions:
 
 ```
-0.0.1 alpha
-0.0.2 alpha
+0.0.1 alpha build 1
+0.0.1 alpha build 2
 ...
-0.1.0 beta - MVP 1
-0.1.1 alpha
-0.1.2 alpha
+0.1.0 beta - MVP 1 (build 15)
+0.1.0 alpha build 16
+0.1.0 alpha build 17
 ...
-0.2.0 beta
-0.2.1 alpha
+0.1.1 beta build 25
+0.1.1 alpha build 26
 ...
-0.3.0 beta with lots of feedback - MVP 2
+0.3.0 beta with lots of feedback - MVP 2 (build whatever)
 ...
 ```
 
