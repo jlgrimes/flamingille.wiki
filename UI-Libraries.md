@@ -2,3 +2,7 @@ The following are the external UI libraries used in Flamingille, and what compon
 
 * [React Native Paper](https://callstack.github.io/react-native-paper/) - A really clean UI framework that most of the standard UI elements come from. These include, but are not limited to text inputs, error message helper text, and some buttons.
 * [React Native Elements](https://react-native-elements.github.io/react-native-elements/) - The icing on the Flamingille cake, if you will. RN Elements provides unique UI components that save us a lot of work, including social media buttons, avatars, badges, and more.
+
+## Potential Candidates
+
+* [React Native Shared Element](https://github.com/IjzerenHein/react-native-shared-element) - come on look at those animations
