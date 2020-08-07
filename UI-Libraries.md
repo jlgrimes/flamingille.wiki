@@ -6,3 +6,5 @@ The following are the external UI libraries used in Flamingille, and what compon
 ## Potential Candidates
 
 * [React Native Shared Element](https://github.com/IjzerenHein/react-native-shared-element) - come on look at those animations
+* [Fluid Transitions](https://github.com/fram-x/FluidTransitions) - maybe for sign up flow? or something?
+* [RN Deck Swiper](https://github.com/alexbrillant/react-native-deck-swiperim) i mean pROBABLY NOT *love copyrights*
