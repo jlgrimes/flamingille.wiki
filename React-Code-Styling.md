@@ -1,0 +1,1 @@
+* All DB queries are performed in the **screen root JS file useEffect**. For example, if we want to render the home page cards, we call the GraphQL query and update the redux state in `HomeScreen.js`. Then in `HomeCardStack.js`, the HTML is rendered based off of the redux state.
